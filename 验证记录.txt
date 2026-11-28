@@ -1,0 +1,7 @@
+0.3.3 验证记录
+工程文件/Swift 引用/资源检查：通过。
+投屏桥接及媒体桥接测试：通过。
+Chromium 本地重建原服务端弹窗，393×852、320×568、852×393：设置 X 可见、命中点击成功，正文可滚动。
+相同三种视口下，原始投屏 CSS 与本版注入后的 dialog、modal-frame、modal-body、device-view、video-layer、touch-layer 的布局矩形完全一致。
+上述为本地布局模拟，不是实际服务器或 iOS WKWebView 真机测试。
+未执行：Xcode 编译、iOS 标签切换/连接设置交互、真机投屏显示验收。
